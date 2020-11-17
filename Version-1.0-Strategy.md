@@ -16,7 +16,7 @@
 ## 2. Timeline for v1.0
 - 0.0 (start 2020-11/12)
   - basic feature of explorer
-- 0.1
+- 0.1 (start 2020-11/17)
   - separate extensions (#31,#13)
   - implement install.sh (#6)
   - bash compatible (#25)
