@@ -17,18 +17,19 @@
 - 0.0 (start 2020-11/12)
   - basic feature of explorer
 - 0.1 - renovation (start 2020-11/17)
-  - separate extensions (#31,#13)
-  - implement install.sh (#6)
-  - bash compatible (#25)
-  - multiple-selection (#46)
-  - `.fzterc` (#43)
+  - ~separate extensions (#31,#13)~
+  - ~implement install (#6)~
+  - ~bash compatible (#25)~
+  - ~`config` (#43)~
+  - ~cut & paste (#15)~
+  - ~quickaccess, jump to $HOME bug fix (#1)~
 - 0.2 - enhance basic functions
   - open with (#23)
-  - editable resolve.setting (#4)
+  - editable resolve.csv (#4)
   - auto resolve, e.g. $USERNAME (#22)
-  - cut & paste (#15)
   - prompt view, ommition too long path (#38)
   - paste, confirm overwriting and can renaming (#14)
   - can't open file name including space, bug fix (#35)
-  - quickaccess, jump to $HOME bug fix (#1)
+- 0.3
+  - multiple-selection (#46)
 
