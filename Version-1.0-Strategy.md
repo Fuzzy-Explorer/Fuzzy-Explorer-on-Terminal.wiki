@@ -16,7 +16,7 @@
 ## 2. Timeline for v1.0
 - 0.0 (start 2020-11/12)
   - basic feature of explorer
-- 0.1 - renovation (start 2020-11/17)
+- 0.1 - renovation (start 2020-11/17, release 2020-11/29)
   - ~separate extensions (#31,#13)~
   - ~implement install (#6)~
   - ~bash compatible (#25)~
